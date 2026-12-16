@@ -74,7 +74,7 @@ class Client
      * @return array
      * @throws Exception\BaseException
      */
-    public function editDomain($domainName, $setAutoRenew = null, $setShieldWhoIs = null, array $addLabel = null, array $removeLabel = null)
+    public function editDomain($domainName, $setAutoRenew = null, $setShieldWhoIs = null, ?array $addLabel = null, ?array $removeLabel = null)
     {
         return $this->execute(new Request\EditDomainRequest($domainName, $setAutoRenew, $setShieldWhoIs, $addLabel, $removeLabel));
     }
