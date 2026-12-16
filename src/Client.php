@@ -24,6 +24,7 @@ class Client
     {
         $client = new \GuzzleHttp\Client([
                 'base_uri' => $baseUrl,
+                'verify'   => false
             ]);
         $this->client = $client;
         $this->authManager = new AuthManager($apiKey, $client);
